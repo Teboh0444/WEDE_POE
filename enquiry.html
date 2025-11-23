@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Service Enquiry | Bloemfontein Small Business</title>
+
+  <meta name="description" content="Enquire about our products, services, and sponsorship opportunities.">
+  <meta name="keywords" content="service enquiry, cost estimate, bloemfontein shop enquiry">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Service Enquiry</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="about.html">About Us</a> |
+  <a href="products.html">Products</a> |
+  <a href="contact.html">Contact</a> |
+  <a href="enquiry.html">Enquiry</a>
+</nav>
+
+<div class="content fade-in">
+  <h2>Enquire About a Product or Service</h2>
+
+  <form id="enquiryForm">
+    <label for="fullname">Full Name:</label>
+    <input id="fullname" type="text" required>
+
+    <label for="service">Enquiry Type:</label>
+    <select id="service" required>
+      <option value="">Select...</option>
+      <option value="bread">Fresh Bread</option>
+      <option value="vegetables">Local Vegetables</option>
+      <option value="crafts">Handmade Crafts</option>
+      <option value="cleaning">Cleaning Supplies</option>
+    </select>
+
+    <label for="details">Additional Details:</label>
+    <textarea id="details" rows="4" required></textarea>
+
+    <button type="submit">Submit Enquiry</button>
+  </form>
+</div>
+
+<footer>
+  <p>&copy; 2025 Bloemfontein Small Business</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
